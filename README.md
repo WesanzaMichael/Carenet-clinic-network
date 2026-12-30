@@ -6,7 +6,7 @@ inter-VLAN routing, DHCP, EtherChannel and Layer 2 security.
 **Status:** In progress
 
 - [x] IP addressing plan
-- [ ] Topology
+- [x] Topology
 - [ ] Configuration
 - [ ] Testing
 
